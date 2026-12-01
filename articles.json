@@ -1,23 +1,54 @@
 {
-  "updatedAt": "2026-11-30T09:00:00+02:00",
+  "updatedAt": "2026-12-01T09:00:00+02:00",
   "articles": [
     {
-      "title": "Google ביטלה את החיוב פי 4 על סוכנים מותאמים ב־Antigravity CLI אחרי מחאת מפתחים",
-      "summary": "לפי דיווח באג בריפו google-antigravity/antigravity-cli, מגרסה 1.5.17 הרצת agy acp --agent עם סוכן מותאם (.agents/agents) צרכה בדיוק פי 4 ממכסת Gemini השבועית והחמש־שעתית לכל טוקן, לעומת 1.5.16 ולעומת הסוכן ברירת המחדל, בלי אזכור בהערות הגרסה. ב־27 בנובמבר כתב מתחזק בריפו שהשינוי מכוון, והציע להעביר הוראות ל־AGENTS.md או ל־skills כדי לקבל את התעריף הרגיל. ב־30 בנובמבר הודיע אותו מתחזק שהשינוי נועד להילחם בשימוש לרעה, ושהוא בוטל בצד השרת, בלי צורך בעדכון אצל המשתמשים.",
-      "source": "GitHub (google-antigravity/antigravity-cli)",
-      "publishedAt": "2026-11-30T06:00:32Z",
-      "eventAt": "2026-11-26",
+      "title": "Cursor הופך ל־Grok Build: האפליקציה נשארת, וחלון הסוכנים נכתב מחדש",
+      "summary": "ב־30 בנובמבר הודיעה SpaceXSI שמוצרי הקוד שלה ושל Cursor מאוחדים תחת השם Grok Build: אפליקציית Cursor הופכת לאפליקציית הדסקטופ של Grok Build, וה־TUI של Grok Build מריץ עכשיו את ה־agent harness של Cursor עם תמיכה במודלים של צד שלישי. לפי ההודעה, ה־IDE, סשנים של סוכנים ומודלים חיצוניים ממשיכים לעבוד כרגיל, ו־Agents Window שנכתב מחדש זמין בבטא פתוחה ומהיר פי 3. החל מ־7 בדצמבר יש לתייג @Build במקום @Cursor ב־Slack, GitHub, Linear ו־Jira; אוטומציות CLI ו־API שקוראות ל־agent ימשיכו לעבוד.",
+      "source": "Grok (SpaceXSI)",
+      "publishedAt": "2026-11-30",
+      "eventAt": "2026-12-07",
       "category": "ai",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+      "url": "https://grok.com/news/cursor-is-now-grok-build"
     },
     {
-      "title": "Rocket, מתחרה הודית ל־Lovable ול־Replit בתחום ה־vibe coding, נסגרת ב־31 בדצמבר",
-      "summary": "לפי TechCrunch (29 בנובמבר 2026), Rocket (לשעבר DhiWise) הודיעה למשתמשים במייל שהפלטפורמה תיסגר ב־31 בדצמבר, הפסיקה למכור מנויים וביקשה להוריד קוד ונתונים לפני כן. לדברי דובר החברה, המשקיעים ביטלו סבב גיוס מתוכנן אחרי שהמנכ\"ל והמייסד חלה קשה בסוף ספטמבר, ולחברה נותרו אז חודשים ספורים של מזומנים. בספטמבר 2025 גייסה החברה 15 מיליון דולר בהובלת Salesforce Ventures, ולפי המנכ\"ל היו לה אז יותר מ־400 אלף משתמשים ו־4.5 מיליון דולר ARR.",
-      "source": "TechCrunch",
-      "publishedAt": "2026-11-29T15:36:00Z",
-      "eventAt": "2026-12-31",
+      "title": "Codex Cloud מקבל דפדפן ודסקטופ: הסוכן בונה, בודק ומשחזר באגים בענן, עם preview פרטי ו־SSH",
+      "summary": "OpenAI הודיעה ב־30 בנובמבר שבסביבת Codex Cloud הסוכן יכול להשתמש בדפדפן ובדסקטופ כדי לבנות ולבדוק פיצ'רים או לשחזר באגים, ושאפשר לנסות את האפליקציה דרך קישור preview פרטי או להתחבר ב־SSH. אפשר להתחיל בסביבת ברירת המחדל בלי ריפו, או ליצור סביבה עם ריפו מ־GitHub או GitLab. לפי OpenAI, זה זמין ב־Plus, Pro ו־Business, לצד עדכונים נוספים כמו credentials קצרי־טווח דרך OIDC ותמיכה ב־GitHub Enterprise Cloud.",
+      "source": "OpenAI Developers (X)",
+      "publishedAt": "2026-11-30T22:49:04Z",
       "category": "ai",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+      "url": "https://x.com/OpenAIDevs/status/2127535412822659537"
+    },
+    {
+      "title": "Scouter: 10,457 משרות הייטק ו־AI פתוחות בישראל, ירידה של 19.4% ב־30 יום",
+      "summary": "לפי מדד Scouter, נכון ל־1 בדצמבר 2026 פתוחות בישראל 10,457 משרות הייטק ו־AI אצל 1,777 מעסיקים, ירידה של 19.4% לעומת הספירה לפני 30 יום. Software Engineer הוא התפקיד עם הכי הרבה משרות פתוחות (1,269), ובחלוקה לפי ניסיון 66% מהמשרות שמציינות דרישה מבקשות 3–5 שנים ו־5.5% בלבד 10+ שנים. Scouter מציינת שחלק מהשינוי נובע מאילו מקורות פרסמו, ולא רק מהגיוס עצמו.",
+      "source": "Job Scouter",
+      "publishedAt": "2026-12-01",
+      "category": "jobs",
+      "url": "https://job-scouter.com/en/market"
+    },
+    {
+      "title": "Claude Code Projects נפתח בבטא ל־Team ו־Enterprise: עבודה גדולה מתפצלת לשרשורים מקבילים",
+      "summary": "Anthropic הרחיבה ב־30 בנובמבר את הבטא הציבורית של Projects לתוכניות Team ו־Enterprise. בכל פרויקט יש צ'אט מתאם שמפצל עבודה גדולה, כמו מיגרציה או שינוי בכל הריפואים, לשרשורים שרצים במקביל, כל אחד עם PR משלו, ושרשורי ענן נשענים על הזיכרון וההוראות של הפרויקט. כדי להתחיל, Owner בארגון צריך להפעיל את Project coordinator בהגדרות; פרויקטים קיימים נשארים כ־classic projects.",
+      "source": "Claude by Anthropic",
+      "publishedAt": "2026-11-30",
+      "category": "ai",
+      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+    },
+    {
+      "title": "התוסף Claude Security רץ עכשיו כ־GitHub Action: סורק PR־ים, מציע תיקונים ויכול לחסום מיזוג",
+      "summary": "Anthropic הודיעה ב־30 בנובמבר שאפשר להריץ את התוסף Claude Security ל־Claude Code כ־GitHub Action שסורק את השינויים בכל PR לחולשות, מציע תיקונים שאפשר לעשות להם commit, ויכול לחסום מיזוג כשהוא מוגדר כבדיקת חובה. נוספו גם triage לממצאי סורקים מקובץ SARIF, ניתוח attack surface ותצוגה חיה של הסריקה בטרמינל. לפי התיעוד, סריקה ב־Actions נספרת על החשבון של מפתח המודל, ושתי סריקות של אותו קוד יכולות להחזיר ממצאים שונים.",
+      "source": "Claude Developers (X)",
+      "publishedAt": "2026-11-30T19:37:44Z",
+      "category": "engineering",
+      "url": "https://x.com/ClaudeDevs/status/2127487260300079139"
+    },
+    {
+      "title": "Anthropic דחתה לינואר את האימון המקדים של המודל הבא, ואמודיי מציע עקרונות לחקיקת AI",
+      "summary": "לפי CNBC (30 בנובמבר), מנכ\"ל Anthropic דריו אמודיי פרסם מסה עם חמישה עקרונות לחקיקה אפשרית: הערכות סיכון, בדיקות וביקורת, מעריכים בלתי תלויים בתוך החברות, מגבלת מהירות שתמנע שיפור עצמי רקורסיבי מלא, וקצב מבוקר לחזית. Anthropic דחתה את ה־pretraining של המודל הבא שלה לינואר כדי לעמוד ביעדי בטיחות ואבטחה. המניה סגרה באותו יום בעלייה של כמעט 16%, מעל 100 דולר לראשונה מאז ההנפקה.",
+      "source": "CNBC",
+      "publishedAt": "2026-11-30T15:32:00Z",
+      "category": "ai",
+      "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
     }
   ]
 }
