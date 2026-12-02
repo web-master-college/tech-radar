@@ -1,54 +1,45 @@
 {
-  "updatedAt": "2026-12-01T09:10:00+02:00",
+  "updatedAt": "2026-12-02T09:00:00+02:00",
   "articles": [
     {
-      "title": "Cursor הופך ל־Grok Build: האפליקציה נשארת, וחלון הסוכנים נכתב מחדש",
-      "summary": "ב־30 בנובמבר הודיעה SpaceXSI שמוצרי הקוד שלה ושל Cursor מאוחדים תחת השם Grok Build: אפליקציית Cursor הופכת לאפליקציית הדסקטופ של Grok Build, וה־TUI של Grok Build מריץ עכשיו את ה־agent harness של Cursor עם תמיכה במודלים של צד שלישי. לפי ההודעה, ה־IDE, סשנים של סוכנים ומודלים חיצוניים ממשיכים לעבוד כרגיל, ו־Agents Window שנכתב מחדש זמין בבטא פתוחה ומהיר פי 3. החל מ־7 בדצמבר יש לתייג @Build במקום @Cursor ב־Slack, GitHub, Linear ו־Jira; אוטומציות CLI ו־API שקוראות ל־agent ימשיכו לעבוד.",
-      "source": "Grok (SpaceXSI)",
+      "title": "AWS משיקה Amplify חדש: מקוד ל־URL חי בפחות מדקה, עם PostgreSQL ו־Better Auth מנוהלים, ו־Kiro Crew משותף לצוותים",
+      "summary": "ב־30 בנובמבר, בכנס re:Invent, הכריזה AWS על AWS Amplify חדש שמאחד hosting מנוהל, מסד נתונים ו־auth: פריסה ב־aws amplifygen3 deploy או ב־Git push, זיהוי של יותר מ־15 פריימוורקים, סביבות preview ו־production נפרדות ו־rollback בצעד אחד. לפי AWS, ה־backend מבוסס PostgreSQL, Better Auth ו־PostgREST, הוא serverless ונרדם כשאין תעבורה, ויש skill ייעודי לסוכני קוד. באותו אירוע הוכרז גם Kiro Crew משותף לצוותים, כך שההתקדמות של מפתח אחד זמינה לכל הצוות.",
+      "source": "AWS News Blog",
       "publishedAt": "2026-11-30",
-      "eventAt": "2026-12-07",
-      "category": "ai",
-      "url": "https://grok.com/news/cursor-is-now-grok-build"
+      "category": "engineering",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/"
     },
     {
-      "title": "Codex Cloud מקבל דפדפן ודסקטופ: הסוכן בונה, בודק ומשחזר באגים בענן, עם preview פרטי ו־SSH",
-      "summary": "OpenAI הודיעה ב־30 בנובמבר שבסביבת Codex Cloud הסוכן יכול להשתמש בדפדפן ובדסקטופ כדי לבנות ולבדוק פיצ'רים או לשחזר באגים, ושאפשר לנסות את האפליקציה דרך קישור preview פרטי או להתחבר ב־SSH. אפשר להתחיל בסביבת ברירת המחדל בלי ריפו, או ליצור סביבה עם ריפו מ־GitHub או GitLab. לפי OpenAI, זה זמין ב־Plus, Pro ו־Business, לצד עדכונים נוספים כמו credentials קצרי־טווח דרך OIDC ותמיכה ב־GitHub Enterprise Cloud.",
-      "source": "OpenAI Developers (X)",
-      "publishedAt": "2026-11-30T22:49:04Z",
+      "title": "Amazon Ergo: מודל open-weights לקוד ולסוכנים, 74.2% ב־DeepSWE ו־1 דולר למיליון טוקני קלט ב־Bedrock",
+      "summary": "Amazon השיקה ב־1 בדצמבר את Ergo, מודל MoE של 1.1 טריליון פרמטרים (55 מיליארד פעילים) עם חלון הקשר של מיליון טוקנים, שמשוחרר כ־open-weights ב־Hugging Face. לפי Amazon, הוא משיג 74.2% ב־DeepSWE ו־46.2% ב־Terminal-Bench 4.0, ומדורג ראשון בין מודלי ה־open-weights האמריקאיים בשבעה מדדי קוד שהיא מדווחת. ב־Bedrock המחיר הוא 1 דולר למיליון טוקני קלט ו־3 דולר לפלט, וניתן גם להריץ אותו עצמאית עם SGLang או vLLM.",
+      "source": "Amazon",
+      "publishedAt": "2026-12-01",
       "category": "ai",
-      "url": "https://x.com/OpenAIDevs/status/2127535412822659537"
+      "url": "https://www.aboutamazon.com/amazon-ergo"
     },
     {
-      "title": "Scouter: 10,457 משרות הייטק ו־AI פתוחות בישראל, ירידה של 19.4% ב־30 יום",
-      "summary": "לפי מדד Scouter, נכון ל־1 בדצמבר 2026 פתוחות בישראל 10,457 משרות הייטק ו־AI אצל 1,777 מעסיקים, ירידה של 19.4% לעומת הספירה לפני 30 יום. Software Engineer הוא התפקיד עם הכי הרבה משרות פתוחות (1,269), ובחלוקה לפי ניסיון 66% מהמשרות שמציינות דרישה מבקשות 3–5 שנים ו־5.5% בלבד 10+ שנים. Scouter מציינת שחלק מהשינוי נובע מאילו מקורות פרסמו, ולא רק מהגיוס עצמו.",
-      "source": "Job Scouter",
+      "title": "JetBrains פותחת תוכנית פרישה מרצון ומצמצמת את הצוות: \"AI משנה את האופן שבו מפתחים תוכנה\"",
+      "summary": "מנכ\"ל JetBrains, קיריל סקריגן, הודיע ב־1 בדצמבר על Voluntary Departure and Support Programme שמאפשר לעובדים זכאים לעזוב עם חבילת פרישה, ועל מעבר ל\"צוות קטן יותר בסך הכול\" והעברת אנשים בין יוזמות. לפי ההודעה, הסיבה היא ש־AI משנה את פיתוח התוכנה ואת צורכי הלקוחות; החברה תמשיך לפתח את ה־IDEs, את JetBrains Air ואת Kotlin, ותכבד הסכמי לקוחות קיימים. ההודעה לא מפרטת כמה עובדים זכאים לתוכנית.",
+      "source": "The JetBrains Blog",
       "publishedAt": "2026-12-01",
       "category": "jobs",
-      "url": "https://job-scouter.com/en/market"
+      "url": "https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities/"
     },
     {
-      "title": "Claude Code Projects נפתח בבטא ל־Team ו־Enterprise: עבודה גדולה מתפצלת לשרשורים מקבילים",
-      "summary": "Anthropic הרחיבה ב־30 בנובמבר את הבטא הציבורית של Projects לתוכניות Team ו־Enterprise. בכל פרויקט יש צ'אט מתאם שמפצל עבודה גדולה, כמו מיגרציה או שינוי בכל הריפואים, לשרשורים שרצים במקביל, כל אחד עם PR משלו, ושרשורי ענן נשענים על הזיכרון וההוראות של הפרויקט. כדי להתחיל, Owner בארגון צריך להפעיל את Project coordinator בהגדרות; פרויקטים קיימים נשארים כ־classic projects.",
-      "source": "Claude by Anthropic",
-      "publishedAt": "2026-11-30",
+      "title": "Playstudios סוגרת את הסטודיו בישראל: כל 75 העובדים יפוטרו",
+      "summary": "לפי TheMarker, חברת הגיימינג האמריקאית Playstudios סוגרת אחרי כעשור את הסטודיו שלה בפלורנטין בתל אביב ומפטרת את כל 75 עובדיו; העובדים עודכנו ב־1 בדצמבר והוזמנו לשימוע, וחלקם ימשיכו כמה חודשים עד סיום העברת הידע. לפי הכתבה, החברה איבדה כ־95% משוויה מאז הנפקתה בנאסד\"ק בסוף 2020, ובתחילת נובמבר סגרה ארבעה מתשעת האולפנים שלה וביטלה יותר מ־177 משרות בעולם.",
+      "source": "TheMarker",
+      "publishedAt": "2026-12-01T13:53:00+02:00",
+      "category": "jobs",
+      "url": "https://www.themarker.com/technation/2026-12-01/ty-article/.highlight/000001a2-3143-d763-a5aa-79ff51650000"
+    },
+    {
+      "title": "OpenAI ו־AWS מרחיבות שיתוף פעולה: Codex ב־Bedrock ו־Bedrock Managed Agents for OpenAI בתצוגה ציבורית",
+      "summary": "OpenAI הודיעה ב־1 בדצמבר על הרחבת השותפות עם AWS: מפתחים יכולים להשתמש ב־Codex וב־GPT-6 Astra דרך Amazon Bedrock, ו־Amazon Bedrock Managed Agents for OpenAI זמין ב־public preview לבניית סוכנים ששומרים הקשר במשימות ארוכות. לקוחות זכאים מקבלים גישה למודלי Cyber לבדיקות חדירה, ו־OpenAI מציעה עד 25 מיליון דולר בקרדיטים של AWS ללקוחות בתעשיות חיוניות, עד 50 אלף דולר ללקוח, שתוקפם עד 31 במרץ 2027.",
+      "source": "OpenAI",
+      "publishedAt": "2026-12-01",
       "category": "ai",
-      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
-    },
-    {
-      "title": "התוסף Claude Security רץ עכשיו כ־GitHub Action: סורק PR־ים, מציע תיקונים ויכול לחסום מיזוג",
-      "summary": "Anthropic הודיעה ב־30 בנובמבר שאפשר להריץ את התוסף Claude Security ל־Claude Code כ־GitHub Action שסורק את השינויים בכל PR לחולשות, מציע תיקונים שאפשר לעשות להם commit, ויכול לחסום מיזוג כשהוא מוגדר כבדיקת חובה. נוספו גם triage לממצאי סורקים מקובץ SARIF, ניתוח attack surface ותצוגה חיה של הסריקה בטרמינל. לפי התיעוד, סריקה ב־Actions נספרת על החשבון של מפתח המודל, ושתי סריקות של אותו קוד יכולות להחזיר ממצאים שונים.",
-      "source": "Claude Developers (X)",
-      "publishedAt": "2026-11-30T19:37:44Z",
-      "category": "engineering",
-      "url": "https://x.com/ClaudeDevs/status/2127487260300079139"
-    },
-    {
-      "title": "Anthropic דחתה לינואר את האימון המקדים של המודל הבא, ואמודיי מציע עקרונות לחקיקת AI",
-      "summary": "לפי CNBC (30 בנובמבר), מנכ\"ל Anthropic דריו אמודיי פרסם מסה עם חמישה עקרונות לחקיקה אפשרית: הערכות סיכון, בדיקות וביקורת, מעריכים בלתי תלויים בתוך החברות, מגבלת מהירות שתמנע שיפור עצמי רקורסיבי מלא, וקצב מבוקר לחזית. Anthropic דחתה את ה־pretraining של המודל הבא שלה לינואר כדי לעמוד ביעדי בטיחות ואבטחה. המניה סגרה באותו יום בעלייה של כמעט 16%, מעל 100 דולר לראשונה מאז ההנפקה.",
-      "source": "CNBC",
-      "publishedAt": "2026-11-30T15:32:00Z",
-      "category": "ai",
-      "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+      "url": "https://openai.com/index/openai-aws-reinvent-2026/"
     }
   ]
 }
