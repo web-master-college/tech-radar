@@ -1,45 +1,53 @@
 {
-  "updatedAt": "2026-12-02T09:00:00+02:00",
+  "updatedAt": "2026-12-03T09:00:00+02:00",
   "articles": [
     {
-      "title": "AWS משיקה Amplify חדש: מקוד ל־URL חי בפחות מדקה, עם PostgreSQL ו־Better Auth מנוהלים, ו־Kiro Crew משותף לצוותים",
-      "summary": "ב־30 בנובמבר, בכנס re:Invent, הכריזה AWS על AWS Amplify חדש שמאחד hosting מנוהל, מסד נתונים ו־auth: פריסה ב־aws amplifygen3 deploy או ב־Git push, זיהוי של יותר מ־15 פריימוורקים, סביבות preview ו־production נפרדות ו־rollback בצעד אחד. לפי AWS, ה־backend מבוסס PostgreSQL, Better Auth ו־PostgREST, הוא serverless ונרדם כשאין תעבורה, ויש skill ייעודי לסוכני קוד. באותו אירוע הוכרז גם Kiro Crew משותף לצוותים, כך שההתקדמות של מפתח אחד זמינה לכל הצוות.",
-      "source": "AWS News Blog",
-      "publishedAt": "2026-11-30",
+      "title": "OpenAI חוזרת בה: המודלים שלה, כולל Astra, נשארים ב־Grok Build (לשעבר Cursor) בהסכם חדש עם SpaceX",
+      "summary": "ב־2 בדצמבר הודיעה OpenAI על הסכם חדש עם SpaceX שמשאיר את המודלים שלה זמינים ב־Grok Build ומרחיב את הגישה למודלי Astra, אחרי שבאוגוסט הודיעה שתנתק את הגישה החל מ־12 בנובמבר ואז דחתה את המועד. לפי OpenAI, ההסכם כולל הגנות חזקות יותר על אופן השימוש במודלים ובפלטים שלהם; Grok Build מסרה שכל משפחת GPT-6, כולל Astra ו־Sol 6.2, זמינה בכלי. תנאים כספיים לא פורסמו.",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-02T18:10:00-08:00",
+      "category": "ai",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+    },
+    {
+      "title": "תקלה קריטית ב־GitHub: Actions, webhooks ו־PR־ים הושבתו חלקית לכ־4.5 שעות, וחלק מהטריגרים לא ישוחזרו אוטומטית",
+      "summary": "ב־2 בדצמבר, בין 16:26 ל־20:51 UTC, דיווחה GitHub על תקלה בדרגת critical שפגעה ב־Actions, webhooks, Notifications, Issues, Projects, pull requests ואינטגרציית Slack, בעקבות כשל מדורג שמקורו במסד נתונים. לפי עמוד הסטטוס, חלק מאירועי push ו־pull request שהגיעו בזמן התקלה לא עובדו ולא יופעלו מחדש אוטומטית, ולכן ייתכן שצריך לדחוף commit חדש, לעדכן את ה־PR או להריץ את ה־workflow ידנית.",
+      "source": "GitHub Status",
+      "publishedAt": "2026-12-02",
       "category": "engineering",
-      "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/"
+      "url": "https://www.githubstatus.com/incidents/121bhnw0ptrb"
     },
     {
-      "title": "Amazon Ergo: מודל open-weights לקוד ולסוכנים, 74.2% ב־DeepSWE ו־1 דולר למיליון טוקני קלט ב־Bedrock",
-      "summary": "Amazon השיקה ב־1 בדצמבר את Ergo, מודל MoE של 1.1 טריליון פרמטרים (55 מיליארד פעילים) עם חלון הקשר של מיליון טוקנים, שמשוחרר כ־open-weights ב־Hugging Face. לפי Amazon, הוא משיג 74.2% ב־DeepSWE ו־46.2% ב־Terminal-Bench 4.0, ומדורג ראשון בין מודלי ה־open-weights האמריקאיים בשבעה מדדי קוד שהיא מדווחת. ב־Bedrock המחיר הוא 1 דולר למיליון טוקני קלט ו־3 דולר לפלט, וניתן גם להריץ אותו עצמאית עם SGLang או vLLM.",
-      "source": "Amazon",
-      "publishedAt": "2026-12-01",
+      "title": "Next.js 16.5: בניית Turbopack מהירה פי 4.2, cache שעובר בין פריסות, ו־next upgrade --ci שבו סוכן קוד פותח PR לשדרוג",
+      "summary": "Vercel שחררה ב־2 בדצמבר את Next.js 16.5. לפי הבלוג, בבנצ'מרק על הדשבורד של Vercel קומפילציה קרה ב־Turbopack מהירה בערך פי 4.2 וצורכת 38% פחות זיכרון; פונקציות עם 'use cache: remote' יכולות לקרוא cache מפריסה קודמת כשהקוד לא השתנה; ו־prefetch=\"navigation\" מאפשר prefetch לקישור בודד. נוספו גם next build --analyze, ניקוי אוטומטי של cache הדיסק, safe mode ניסיוני ל־next/image ו־Route Handlers ניסיוניים ב־Go.",
+      "source": "Next.js Blog",
+      "publishedAt": "2026-12-02",
+      "category": "engineering",
+      "url": "https://nextjs.org/blog/next-16-5"
+    },
+    {
+      "title": "Claude Code 2.1.334: ברירת המחדל של auto-compact יורדת לכ־400K טוקנים ברוב המודלים עם חלון של מיליון",
+      "summary": "בגרסה 2.1.334, שפורסמה ב־1 בדצמבר, שינתה Anthropic את הגדרת ה־auto של auto-compact לכ־400K טוקנים ברוב מודלי ה־1M הנוכחיים, כולל ריצות ‎-p ו־SDK; השינוי מתגלגל בהדרגה. את החלון המלא אפשר להחזיר עם ‎/autocompact 1m או ב־‎/config, שקיבל שורה חדשה לגודל חלון ה־auto-compact. באותה גרסה נוספה גם תמיכה בקובצי REVIEW.md ברמת תיקייה ל־‎/code-review.",
+      "source": "GitHub (anthropics/claude-code)",
+      "publishedAt": "2026-12-01T22:12:28Z",
       "category": "ai",
-      "url": "https://www.aboutamazon.com/amazon-ergo"
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334"
     },
     {
-      "title": "JetBrains פותחת תוכנית פרישה מרצון ומצמצמת את הצוות: \"AI משנה את האופן שבו מפתחים תוכנה\"",
-      "summary": "מנכ\"ל JetBrains, קיריל סקריגן, הודיע ב־1 בדצמבר על Voluntary Departure and Support Programme שמאפשר לעובדים זכאים לעזוב עם חבילת פרישה, ועל מעבר ל\"צוות קטן יותר בסך הכול\" והעברת אנשים בין יוזמות. לפי ההודעה, הסיבה היא ש־AI משנה את פיתוח התוכנה ואת צורכי הלקוחות; החברה תמשיך לפתח את ה־IDEs, את JetBrains Air ואת Kotlin, ותכבד הסכמי לקוחות קיימים. ההודעה לא מפרטת כמה עובדים זכאים לתוכנית.",
-      "source": "The JetBrains Blog",
-      "publishedAt": "2026-12-01",
+      "title": "Goldman Sachs: סימנים ראשונים לכך ש־AI מחליף משרות בארה\"ב, ובמיוחד אצל עובדי טק צעירים",
+      "summary": "לפי דוח של האסטרטגית שרה דונג מ־Goldman Sachs שפורסם ב־2 בדצמבר, נראית חולשה בתעסוקה בשיווק, עיצוב גרפי, שירות לקוחות וחלקים מתחום הטק, ושיעור האבטלה של עובדי טק צעירים עלה מעל זה של עובדי הטק בכלל. Goldman מונה 208,000 פיטורים בחברות שיוחסו ל־AI מאז מאי 2023, מתוכם 1,200 באוקטובר. הכתבה מביאה גם את סקר ה־OECD, שלפיו רק 11% מהמעסיקים שמשתמשים ב־AI צמצמו כוח אדם.",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-02",
       "category": "jobs",
-      "url": "https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities/"
+      "url": "https://ca.finance.yahoo.com/news/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html"
     },
     {
-      "title": "Playstudios סוגרת את הסטודיו בישראל: כל 75 העובדים יפוטרו",
-      "summary": "לפי TheMarker, חברת הגיימינג האמריקאית Playstudios סוגרת אחרי כעשור את הסטודיו שלה בפלורנטין בתל אביב ומפטרת את כל 75 עובדיו; העובדים עודכנו ב־1 בדצמבר והוזמנו לשימוע, וחלקם ימשיכו כמה חודשים עד סיום העברת הידע. לפי הכתבה, החברה איבדה כ־95% משוויה מאז הנפקתה בנאסד\"ק בסוף 2020, ובתחילת נובמבר סגרה ארבעה מתשעת האולפנים שלה וביטלה יותר מ־177 משרות בעולם.",
-      "source": "TheMarker",
-      "publishedAt": "2026-12-01T13:53:00+02:00",
-      "category": "jobs",
-      "url": "https://www.themarker.com/technation/2026-12-01/ty-article/.highlight/000001a2-3143-d763-a5aa-79ff51650000"
-    },
-    {
-      "title": "OpenAI ו־AWS מרחיבות שיתוף פעולה: Codex ב־Bedrock ו־Bedrock Managed Agents for OpenAI בתצוגה ציבורית",
-      "summary": "OpenAI הודיעה ב־1 בדצמבר על הרחבת השותפות עם AWS: מפתחים יכולים להשתמש ב־Codex וב־GPT-6 Astra דרך Amazon Bedrock, ו־Amazon Bedrock Managed Agents for OpenAI זמין ב־public preview לבניית סוכנים ששומרים הקשר במשימות ארוכות. לקוחות זכאים מקבלים גישה למודלי Cyber לבדיקות חדירה, ו־OpenAI מציעה עד 25 מיליון דולר בקרדיטים של AWS ללקוחות בתעשיות חיוניות, עד 50 אלף דולר ללקוח, שתוקפם עד 31 במרץ 2027.",
-      "source": "OpenAI",
-      "publishedAt": "2026-12-01",
+      "title": "NVIDIA ושותפות יקימו בישראל AI factories עם יותר מ־200,000 GPUs, בשלבים עד 2030",
+      "summary": "NVIDIA הודיעה ב־30 בנובמבר בתל אביב ש־Crusoe, Highrise AI, Nebius ו־SDS AI מקימות בישראל AI factories עם יותר מ־200,000 מעבדי Blackwell ו־Rubin, שיעלו לאוויר בשלבים עד 2030. לפי ההודעה, הבנייה כבר התחילה, והתשתית נועדה להגדיל את כוח המחשוב המקומי לאימון ול־inference עבור סטארטאפים, חברות וחוקרים בישראל. ההודעה לא מפרטת היקף השקעה או מספר משרות.",
+      "source": "NVIDIA",
+      "publishedAt": "2026-11-30",
       "category": "ai",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx"
     }
   ]
 }
