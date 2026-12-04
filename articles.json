@@ -1,53 +1,54 @@
 {
-  "updatedAt": "2026-12-03T09:10:00+02:00",
+  "updatedAt": "2026-12-04T09:00:00+02:00",
   "articles": [
     {
-      "title": "OpenAI חוזרת בה: המודלים שלה, כולל Astra, נשארים ב־Grok Build (לשעבר Cursor) בהסכם חדש עם SpaceX",
-      "summary": "ב־2 בדצמבר הודיעה OpenAI על הסכם חדש עם SpaceX שמשאיר את המודלים שלה זמינים ב־Grok Build ומרחיב את הגישה למודלי Astra, אחרי שבאוגוסט הודיעה שתנתק את הגישה החל מ־12 בנובמבר ואז דחתה את המועד. לפי OpenAI, ההסכם כולל הגנות חזקות יותר על אופן השימוש במודלים ובפלטים שלהם; Grok Build מסרה שכל משפחת GPT-6, כולל Astra ו־Sol 6.2, זמינה בכלי. תנאים כספיים לא פורסמו.",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-02T18:10:00-08:00",
-      "category": "ai",
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
-    },
-    {
-      "title": "תקלה קריטית ב־GitHub: Actions, webhooks ו־PR־ים הושבתו חלקית לכ־4.5 שעות, וחלק מהטריגרים לא ישוחזרו אוטומטית",
-      "summary": "ב־2 בדצמבר, בין 16:26 ל־20:51 UTC, דיווחה GitHub על תקלה בדרגת critical שפגעה ב־Actions, webhooks, Notifications, Issues, Projects, pull requests ואינטגרציית Slack, בעקבות כשל מדורג שמקורו במסד נתונים. לפי עמוד הסטטוס, חלק מאירועי push ו־pull request שהגיעו בזמן התקלה לא עובדו ולא יופעלו מחדש אוטומטית, ולכן ייתכן שצריך לדחוף commit חדש, לעדכן את ה־PR או להריץ את ה־workflow ידנית.",
-      "source": "GitHub Status",
-      "publishedAt": "2026-12-02",
-      "category": "engineering",
-      "url": "https://www.githubstatus.com/incidents/121bhnw0ptrb"
-    },
-    {
-      "title": "Next.js 16.5: בניית Turbopack מהירה פי 4.2, cache שעובר בין פריסות, ו־next upgrade --ci שבו סוכן קוד פותח PR לשדרוג",
-      "summary": "Vercel שחררה ב־2 בדצמבר את Next.js 16.5. לפי הבלוג, בבנצ'מרק על הדשבורד של Vercel קומפילציה קרה ב־Turbopack מהירה בערך פי 4.2 וצורכת 38% פחות זיכרון; פונקציות עם 'use cache: remote' יכולות לקרוא cache מפריסה קודמת כשהקוד לא השתנה; ו־prefetch=\"navigation\" מאפשר prefetch לקישור בודד. נוספו גם next build --analyze, ניקוי אוטומטי של cache הדיסק, safe mode ניסיוני ל־next/image ו־Route Handlers ניסיוניים ב־Go.",
-      "source": "Next.js Blog",
-      "publishedAt": "2026-12-02",
-      "category": "engineering",
-      "url": "https://nextjs.org/blog/next-16-5"
-    },
-    {
-      "title": "Claude Code 2.1.334: ברירת המחדל של auto-compact יורדת לכ־400K טוקנים ברוב המודלים עם חלון של מיליון",
-      "summary": "בגרסה 2.1.334, שפורסמה ב־1 בדצמבר, שינתה Anthropic את הגדרת ה־auto של auto-compact לכ־400K טוקנים ברוב מודלי ה־1M הנוכחיים, כולל ריצות ‎-p ו־SDK; השינוי מתגלגל בהדרגה. את החלון המלא אפשר להחזיר עם ‎/autocompact 1m או ב־‎/config, שקיבל שורה חדשה לגודל חלון ה־auto-compact. באותה גרסה נוספה גם תמיכה בקובצי REVIEW.md ברמת תיקייה ל־‎/code-review.",
-      "source": "GitHub (anthropics/claude-code)",
-      "publishedAt": "2026-12-01T22:12:28Z",
-      "category": "ai",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334"
-    },
-    {
-      "title": "Goldman Sachs: סימנים ראשונים לכך ש־AI מחליף משרות בארה\"ב, ובמיוחד אצל עובדי טק צעירים",
-      "summary": "לפי דוח של האסטרטגית שרה דונג מ־Goldman Sachs שפורסם ב־2 בדצמבר, נראית חולשה בתעסוקה בשיווק, עיצוב גרפי, שירות לקוחות וחלקים מתחום הטק, ושיעור האבטלה של עובדי טק צעירים עלה מעל זה של עובדי הטק בכלל. Goldman מונה 208,000 פיטורים בחברות שיוחסו ל־AI מאז מאי 2023, מתוכם 1,200 באוקטובר. הכתבה מביאה גם את סקר ה־OECD, שלפיו רק 11% מהמעסיקים שמשתמשים ב־AI צמצמו כוח אדם.",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-02",
+      "title": "Playtika מפטרת עוד 15% מהעובדים, כ־375 משרות, בנימוק של מעבר לצוותים קטנים עם AI",
+      "summary": "חברת הגיימינג הישראלית Playtika הודיעה ב־2 בדצמבר על קיצוץ של כ־15% מכוח האדם, כ־375 משרות, פחות משנה אחרי קיצוץ קודם של כ־500 משרות בינואר. לפי מכתב המנכ\"ל רוברט אנטוקול, כמעט כל העובדים משתמשים ב־AI מדי יום והחברה עוברת ל\"צוותים קטנים, זריזים ואוטונומיים יותר\", ובמקביל ההכנסות מרוב תיק המשחקים מאתגרות. המכתב לא מפרט אילו משרדים או מחלקות ייפגעו.",
+      "source": "Ctech by Calcalist",
+      "publishedAt": "2026-12-02T11:54:00+02:00",
       "category": "jobs",
-      "url": "https://ca.finance.yahoo.com/news/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html"
+      "url": "https://www.calcalistech.com/ctechnews/article/jvh0ft127"
     },
     {
-      "title": "NVIDIA ושותפות יקימו בישראל AI factories עם יותר מ־200,000 GPUs, בשלבים עד 2030",
-      "summary": "NVIDIA הודיעה ב־30 בנובמבר בתל אביב ש־Crusoe, Highrise AI, Nebius ו־SDS AI מקימות בישראל AI factories עם יותר מ־200,000 מעבדי Blackwell ו־Rubin, שיעלו לאוויר בשלבים עד 2030. לפי ההודעה, הבנייה כבר התחילה, והתשתית נועדה להגדיל את כוח המחשוב המקומי לאימון ול־inference עבור סטארטאפים, חברות וחוקרים בישראל. ההודעה לא מפרטת היקף השקעה או מספר משרות.",
-      "source": "NVIDIA",
-      "publishedAt": "2026-11-30",
+      "title": "Node.js תפרסם ב־9 בדצמבר עדכוני אבטחה בחומרה גבוהה לגרסאות 22, 24 ו־26",
+      "summary": "פרויקט Node.js הודיע מראש שישחרר גרסאות חדשות לקווים 26.x, 24.x ו־22.x ב־9 בדצמבר 2026 או זמן קצר אחריו, לתיקון חולשות אבטחה. החומרה הגבוהה ביותר בכל שלושת הקווים היא HIGH, ופרטי החולשות וגרסאות התיקון טרם פורסמו. גרסאות End-of-Life מושפעות תמיד.",
+      "source": "Node.js Blog",
+      "publishedAt": "2026-12-02T12:00:00Z",
+      "eventAt": "2026-12-09",
+      "category": "engineering",
+      "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+    },
+    {
+      "title": "Cognition גייסה יותר מ־3 מיליארד דולר לפי שווי של 78 מיליארד: הרווח השנתי של Devin עבר 1.4 מיליארד דולר",
+      "summary": "Cognition, החברה מאחורי סוכן הקוד Devin, הודיעה ב־3 בדצמבר על גיוס של יותר מ־3 מיליארד דולר לפי שווי של 78 מיליארד דולר. לפי החברה, מאז הסבב בספטמבר מספר ה־PR־ים הממוזגים של Devin ביום עלה ב־95% וקצב ההכנסות עלה מכ־900 מיליון ליותר מ־1.4 מיליארד דולר; הכסף יופנה לסוכנים שעובדים כצוות (Devin Bots) ולאבטחת קוד, וכ־20% מהסשנים כבר עוסקים באבטחה.",
+      "source": "Cognition",
+      "publishedAt": "2026-12-03",
       "category": "ai",
-      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx"
+      "url": "https://cognition.com/blog/cognition-at-78b"
+    },
+    {
+      "title": "Copilot code review מסמן עכשיו תלויות פגיעות ורישיונות בעייתיים כבר ב־PR שמוסיף אותן",
+      "summary": "GitHub הוסיפה ב־3 בדצמבר, בתצוגה ציבורית, שתי סריקות ל־Copilot code review: בדיקת חבילות שנוספו או עודכנו מול GitHub Advisory Database, עם חומרה וגרסת התיקון הראשונה, ובדיקת רישיון מול רשימה מובנית של רישיונות קוד פתוח נפוצים. הסריקות כבויות כברירת מחדל, מופעלות בהגדרות הארגון או הריפו, ונספרות על חשבון ה־AI credits של הסקירה.",
+      "source": "GitHub Changelog",
+      "publishedAt": "2026-12-03",
+      "category": "ai",
+      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/"
+    },
+    {
+      "title": "AI SDK 7.1 של Vercel: היגוי סוכנים באמצע ריצה, tool search, סוכנים עמידים ומחזור גרסאות קבוע",
+      "summary": "Vercel שחררה ב־3 בדצמבר את AI SDK 7.1, עם adapters ל־Cursor, GitHub Copilot, Cline ו־Grok Build, תיקונים ושאלות המשך בתור לסוכנים רצים, החלטות מוקלדות עם experimental_decide, tool search וקוד מבודד, retries לסטרימים ו־WorkflowAgent עם trace אחד של OpenTelemetry לכל ריצה עמידה. מעכשיו יש גרסת minor חודשית ו־major אחת בשנה ביוני; התמיכה ב־AI SDK 5 מסתיימת בסוף 2026.",
+      "source": "Vercel Blog",
+      "publishedAt": "2026-12-03",
+      "category": "engineering",
+      "url": "https://vercel.com/blog/ai-sdk-7-1"
+    },
+    {
+      "title": "Gemini API: אפשר לשנות הוראות מערכת וכלים באמצע שיחה בלי לשבור את ה־prompt cache",
+      "summary": "Google הוסיפה ב־3 בדצמבר, בתצוגה מקדימה ב־Interactions API, שלב system_input שאפשר לשלוח בכל תור כדי לעדכן הוראות מערכת או להוסיף ולהסיר כלים. לפי Google, להוראה יש אותה סמכות כמו להוראת המערכת הראשית והיא גוברת על הודעות משתמש, בזמן שהתורות הקודמים נשארים ב־cache, כך שסוכנים ארוכים לא צריכים לעבד מחדש את כל ההיסטוריה.",
+      "source": "Google Blog",
+      "publishedAt": "2026-12-03",
+      "category": "ai",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
     }
   ]
 }
