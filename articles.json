@@ -1,54 +1,53 @@
 {
-  "updatedAt": "2026-12-04T09:00:00+02:00",
+  "updatedAt": "2026-12-05T09:00:00+02:00",
   "articles": [
     {
-      "title": "Playtika מפטרת עוד 15% מהעובדים, כ־375 משרות, בנימוק של מעבר לצוותים קטנים עם AI",
-      "summary": "חברת הגיימינג הישראלית Playtika הודיעה ב־2 בדצמבר על קיצוץ של כ־15% מכוח האדם, כ־375 משרות, פחות משנה אחרי קיצוץ קודם של כ־500 משרות בינואר. לפי מכתב המנכ\"ל רוברט אנטוקול, כמעט כל העובדים משתמשים ב־AI מדי יום והחברה עוברת ל\"צוותים קטנים, זריזים ואוטונומיים יותר\", ובמקביל ההכנסות מרוב תיק המשחקים מאתגרות. המכתב לא מפרט אילו משרדים או מחלקות ייפגעו.",
-      "source": "Ctech by Calcalist",
-      "publishedAt": "2026-12-02T11:54:00+02:00",
+      "title": "דו\"ח WEF: מעסיקים בישראל צופים ירידה של 19% במשרות מפתחי תוכנה, בזמן שבעולם צופים עלייה של 8%",
+      "summary": "דו\"ח עתיד המשרות 2027 של הפורום הכלכלי העולמי, שפורסם ב־3 בדצמבר ומבוסס על סקר של יותר מ־1,500 מעסיקים גדולים ב־55 מדינות, מצא פער חד בין ישראל לעולם: בישראל צופים ירידה של 19% במשרות מפתחי תוכנה ויישומים ועלייה של 5% בלבד במשרות פול סטאק, לעומת עלייה של 8% ו־32% בעולם. ברמה העולמית משרות מפתחי ווב צפויות לרדת ב־22% ובודקי תוכנה ב־16%, ו־94% מהמעסיקים בישראל מתכננים לבנות מחדש תפקידים קיימים עד 2032.",
+      "source": "כלכליסט",
+      "publishedAt": "2026-12-03T14:22:00+02:00",
       "category": "jobs",
-      "url": "https://www.calcalistech.com/ctechnews/article/jvh0ft127"
+      "url": "https://www.calcalist.co.il/calcalistech/article/s1cln0cy7e"
     },
     {
-      "title": "Node.js תפרסם ב־9 בדצמבר עדכוני אבטחה בחומרה גבוהה לגרסאות 22, 24 ו־26",
-      "summary": "פרויקט Node.js הודיע מראש שישחרר גרסאות חדשות לקווים 26.x, 24.x ו־22.x ב־9 בדצמבר 2026 או זמן קצר אחריו, לתיקון חולשות אבטחה. החומרה הגבוהה ביותר בכל שלושת הקווים היא HIGH, ופרטי החולשות וגרסאות התיקון טרם פורסמו. גרסאות End-of-Life מושפעות תמיד.",
-      "source": "Node.js Blog",
-      "publishedAt": "2026-12-02T12:00:00Z",
-      "eventAt": "2026-12-09",
+      "title": "Codex CLI 0.174.0: פותחים שיחת ענן מהטרמינל עם codex --cloud, ו־Agent Command Center מאחד משימות מקומיות ומשימות ענן",
+      "summary": "OpenAI שחררה ב־4 בדצמבר את Codex CLI 0.174.0: אפשר לפתוח שיחת Cloud עם codex --cloud ולחזור אליה עם codex resume --cloud, ולבחור סביבה עם --env. ב־Agent Command Center רואים משימות מקומיות ומשימות ענן יחד, /diff מוצג לצד השיחה, ו־/status מציג שימוש, מגבלות קצב והרשאות. הגרסה גם מתקנת את סדר הקריאה של טקסט בעברית ובערבית שמעורב בקוד, ב־URL־ים ובמספרים.",
+      "source": "OpenAI Codex (GitHub)",
+      "publishedAt": "2026-12-04T02:05:06Z",
+      "category": "ai",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0"
+    },
+    {
+      "title": "TypeScript 7.1 RC: יעד es2026 יציב, import attributes במודולים אמביינטיים, וחבילת WebAssembly ניסיונית",
+      "summary": "Microsoft פרסמה ב־4 בדצמבר את ה־Release Candidate של TypeScript 7.1 (npm install -D typescript@rc). הגרסה מוסיפה תמיכה ב־import attributes בהצהרות מודול אמביינטיות (למשל type: \"text\" או \"css\"), את es2026 כ־target ו־lib יציבים, ואת הדגל --disableDynamicImportExtensionRewriting, וכן חבילת WebAssembly ניסיונית להרצה בדפדפן ובסביבות WASI. לפי הצוות הגרסה סגורה לפיצ'רים והגרסה היציבה צפויה בתוך שבועיים.",
+      "source": "TypeScript Blog",
+      "publishedAt": "2026-12-04",
       "category": "engineering",
-      "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/"
     },
     {
-      "title": "Cognition גייסה יותר מ־3 מיליארד דולר לפי שווי של 78 מיליארד: הרווח השנתי של Devin עבר 1.4 מיליארד דולר",
-      "summary": "Cognition, החברה מאחורי סוכן הקוד Devin, הודיעה ב־3 בדצמבר על גיוס של יותר מ־3 מיליארד דולר לפי שווי של 78 מיליארד דולר. לפי החברה, מאז הסבב בספטמבר מספר ה־PR־ים הממוזגים של Devin ביום עלה ב־95% וקצב ההכנסות עלה מכ־900 מיליון ליותר מ־1.4 מיליארד דולר; הכסף יופנה לסוכנים שעובדים כצוות (Devin Bots) ולאבטחת קוד, וכ־20% מהסשנים כבר עוסקים באבטחה.",
-      "source": "Cognition",
-      "publishedAt": "2026-12-03",
+      "title": "Claude Code 2.1.336: ארגונים מנהלים hooks ו־status line ממסוף הניהול של Anthropic, בלי לפרוס managed-settings.json",
+      "summary": "בגרסה 2.1.336 של Claude Code, שיצאה ב־3 בדצמבר, הגדרות שמנהל מגדיר ב־Enterprise Admin Console כוללות עכשיו גם hooks ו־status line, ומוחלות על Claude Code בטרמינל וב־VS Code כשהמפתח מתחבר לארגון. נוספו גם תמיכה ב־base URL לחיבורי Bedrock, Google Cloud ו־Microsoft Foundry, התחברות דרך ספק זהויות ל־proxy של Bedrock, וההגדרה allowedAdminConsoleOrgUUIDs. לפי התיעוד, ההתחברות לארגון היא בחירה של המפתח, אלא אם קובץ managed settings מקומי מחייב אותה.",
+      "source": "Claude Code (GitHub)",
+      "publishedAt": "2026-12-03T20:16:11Z",
       "category": "ai",
-      "url": "https://cognition.com/blog/cognition-at-78b"
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336"
     },
     {
-      "title": "Copilot code review מסמן עכשיו תלויות פגיעות ורישיונות בעייתיים כבר ב־PR שמוסיף אותן",
-      "summary": "GitHub הוסיפה ב־3 בדצמבר, בתצוגה ציבורית, שתי סריקות ל־Copilot code review: בדיקת חבילות שנוספו או עודכנו מול GitHub Advisory Database, עם חומרה וגרסת התיקון הראשונה, ובדיקת רישיון מול רשימה מובנית של רישיונות קוד פתוח נפוצים. הסריקות כבויות כברירת מחדל, מופעלות בהגדרות הארגון או הריפו, ונספרות על חשבון ה־AI credits של הסקירה.",
-      "source": "GitHub Changelog",
-      "publishedAt": "2026-12-03",
+      "title": "Gemini API: ה־implicit cache של מודלי Gemini 4 נשמר עד 12 שעות על SSD, בלי תוספת תשלום",
+      "summary": "לפי יומן השינויים של Gemini API מ־4 בדצמבר, מודלי Gemini 4 יכולים עכשיו לשמור קידומות prompt שנפלטו מה־implicit cache באחסון עמיד ומוצפן (SSD) עד 12 שעות, כדי להעלות את שיעור הפגיעות ב־cache, בלי עמלת אחסון נוספת. פרויקטים עם חריגת zero data retention מאושרת נשארים על caching בזיכרון בלבד. העדכון מגיע יום אחרי האפשרות לשנות הוראות מערכת וכלים באמצע שיחה בלי לשבור את ה־cache.",
+      "source": "Google AI Studio",
+      "publishedAt": "2026-12-04",
       "category": "ai",
-      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/"
+      "url": "https://aistudio.google.com/docs/changelog"
     },
     {
-      "title": "AI SDK 7.1 של Vercel: היגוי סוכנים באמצע ריצה, tool search, סוכנים עמידים ומחזור גרסאות קבוע",
-      "summary": "Vercel שחררה ב־3 בדצמבר את AI SDK 7.1, עם adapters ל־Cursor, GitHub Copilot, Cline ו־Grok Build, תיקונים ושאלות המשך בתור לסוכנים רצים, החלטות מוקלדות עם experimental_decide, tool search וקוד מבודד, retries לסטרימים ו־WorkflowAgent עם trace אחד של OpenTelemetry לכל ריצה עמידה. מעכשיו יש גרסת minor חודשית ו־major אחת בשנה ביוני; התמיכה ב־AI SDK 5 מסתיימת בסוף 2026.",
-      "source": "Vercel Blog",
-      "publishedAt": "2026-12-03",
-      "category": "engineering",
-      "url": "https://vercel.com/blog/ai-sdk-7-1"
-    },
-    {
-      "title": "Gemini API: אפשר לשנות הוראות מערכת וכלים באמצע שיחה בלי לשבור את ה־prompt cache",
-      "summary": "Google הוסיפה ב־3 בדצמבר, בתצוגה מקדימה ב־Interactions API, שלב system_input שאפשר לשלוח בכל תור כדי לעדכן הוראות מערכת או להוסיף ולהסיר כלים. לפי Google, להוראה יש אותה סמכות כמו להוראת המערכת הראשית והיא גוברת על הודעות משתמש, בזמן שהתורות הקודמים נשארים ב־cache, כך שסוכנים ארוכים לא צריכים לעבד מחדש את כל ההיסטוריה.",
-      "source": "Google Blog",
-      "publishedAt": "2026-12-03",
-      "category": "ai",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+      "title": "Amazon: קיצוץ סוף השנה פגע בכ־300 משרות, כולל חלק מצוות הפיתוח של Goodreads",
+      "summary": "Amazon אישרה ל־TechCrunch ב־4 בדצמבר שעובדי Goodreads בסיאטל נפגעו בקיצוץ של סוף השנה, שלפי החברה כלל כ־300 משרות בחטיבות כמו משאבי אנוש, ספרים, Kindle ו־Amazon Business. לפי Amazon נפגע \"מספר קטן\" של עובדי Goodreads ותמיכת ההנדסה הכוללת באפליקציה לא השתנתה, בניגוד לשמועות שכל צוות ההנדסה פוטר. מי שלא ימצא תפקיד אחר בחברה יקבל פיצויים ושירותי השמה.",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-04T06:29:00-08:00",
+      "category": "jobs",
+      "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/"
     }
   ]
 }
